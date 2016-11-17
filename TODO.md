@@ -1,5 +1,6 @@
 ## MUST
 - Add tests covering all widget types.
+- Generate docstring-based documentation.
 
 ## SHOULD
 
